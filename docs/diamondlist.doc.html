@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link type="text/css" rel="stylesheet" href="./styles/graphdoc.css" />
+    <title>DiamondList</title>
+    <link href="https://fonts.googleapis.com/css?family=Ubuntu+Mono:400,700" rel="stylesheet"><link type="text/css" rel="stylesheet" href="./assets/code.css" /><link type="text/css" rel="stylesheet" href="./assets/require-by.css" />
+</head>
+<body class="slds-scrollable--y">
+    <nav class="slds-grid slds-grid--vertical slds-col--rule-right">
+        <header class="slds-p-around--medium slds-col slds-shrik slds-grow-none">
+            <button class="slds-button slds-button--icon slds-float--right js-toggle-navigation less-than-medium">
+                <i class="material-icons">close</i>
+            </button>
+                <h3 class="slds-text-heading--medium"><a href="./">GraphQL Schema</a></h3>
+            <div class="slds-p-top--small">
+                <input id="type-search" type="text" placeholder="Search a type" autofocus="" class="slds-input" />
+            </div>
+        </header>
+        <div id="navication-scroll" class="slds-scrollable--y slds-col slds-grow">
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Schema</h4>
+    <ul>
+        <li  title="Query">
+            <a href="query.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Query
+            </a>
+        </li>
+        <li  title="Mutation">
+            <a href="mutation.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Mutation
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Scalars</h4>
+    <ul>
+        <li  title="Boolean">
+            <a href="boolean.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Boolean
+            </a>
+        </li>
+        <li  title="Float">
+            <a href="float.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Float
+            </a>
+        </li>
+        <li  title="ID">
+            <a href="id.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                ID
+            </a>
+        </li>
+        <li  title="Int">
+            <a href="int.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Int
+            </a>
+        </li>
+        <li  title="String">
+            <a href="string.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                String
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Enums</h4>
+    <ul>
+        <li  title="Currency">
+            <a href="currency.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Currency
+            </a>
+        </li>
+        <li  title="DiamondAvailability">
+            <a href="diamondavailability.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondAvailability
+            </a>
+        </li>
+        <li  title="DiamondClarity">
+            <a href="diamondclarity.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondClarity
+            </a>
+        </li>
+        <li  title="DiamondColor">
+            <a href="diamondcolor.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondColor
+            </a>
+        </li>
+        <li  title="DiamondFluorescenseIntensity">
+            <a href="diamondfluorescenseintensity.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondFluorescenseIntensity
+            </a>
+        </li>
+        <li  title="DiamondOrderType">
+            <a href="diamondordertype.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondOrderType
+            </a>
+        </li>
+        <li  title="DiamondQuality">
+            <a href="diamondquality.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondQuality
+            </a>
+        </li>
+        <li  title="FancyIntensity">
+            <a href="fancyintensity.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                FancyIntensity
+            </a>
+        </li>
+        <li  title="Girdle">
+            <a href="girdle.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Girdle
+            </a>
+        </li>
+        <li  title="Loupe360Scheme">
+            <a href="loupe360scheme.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Loupe360Scheme
+            </a>
+        </li>
+        <li  title="OrderDirection">
+            <a href="orderdirection.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                OrderDirection
+            </a>
+        </li>
+        <li  title="RequiredStep">
+            <a href="requiredstep.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                RequiredStep
+            </a>
+        </li>
+        <li  title="SupplierApiType">
+            <a href="supplierapitype.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                SupplierApiType
+            </a>
+        </li>
+        <li  title="UserRole">
+            <a href="userrole.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                UserRole
+            </a>
+        </li>
+        <li  title="__DirectiveLocation">
+            <a href="directivelocation.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __DirectiveLocation
+            </a>
+        </li>
+        <li  title="__TypeKind">
+            <a href="typekind.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __TypeKind
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Objects</h4>
+    <ul>
+        <li  title="Authenticate">
+            <a href="authenticate.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Authenticate
+            </a>
+        </li>
+        <li  title="Certificate">
+            <a href="certificate.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Certificate
+            </a>
+        </li>
+        <li  title="Company">
+            <a href="company.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Company
+            </a>
+        </li>
+        <li  title="Diamond">
+            <a href="diamond.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Diamond
+            </a>
+        </li>
+        <li  title="DiamondItem">
+            <a href="diamonditem.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondItem
+            </a>
+        </li>
+        <li class="slds-is-active" title="DiamondList">
+            <a href="diamondlist.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondList
+            </a>
+        </li>
+        <li  title="Enquiry">
+            <a href="enquiry.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Enquiry
+            </a>
+        </li>
+        <li  title="ExchangeRate">
+            <a href="exchangerate.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                ExchangeRate
+            </a>
+        </li>
+        <li  title="Hold">
+            <a href="hold.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Hold
+            </a>
+        </li>
+        <li  title="PublicUser">
+            <a href="publicuser.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                PublicUser
+            </a>
+        </li>
+        <li  title="Session">
+            <a href="session.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                Session
+            </a>
+        </li>
+        <li  title="TwoFactorAuthSecret">
+            <a href="twofactorauthsecret.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                TwoFactorAuthSecret
+            </a>
+        </li>
+        <li  title="User">
+            <a href="user.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                User
+            </a>
+        </li>
+        <li  title="V360Info">
+            <a href="v360info.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                V360Info
+            </a>
+        </li>
+        <li  title="__Directive">
+            <a href="directive.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __Directive
+            </a>
+        </li>
+        <li  title="__EnumValue">
+            <a href="enumvalue.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __EnumValue
+            </a>
+        </li>
+        <li  title="__Field">
+            <a href="field.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __Field
+            </a>
+        </li>
+        <li  title="__InputValue">
+            <a href="inputvalue.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __InputValue
+            </a>
+        </li>
+        <li  title="__Schema">
+            <a href="schema.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __Schema
+            </a>
+        </li>
+        <li  title="__Type">
+            <a href="type.spec.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                __Type
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Input Objects</h4>
+    <ul>
+        <li  title="DiamondOrder">
+            <a href="diamondorder.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondOrder
+            </a>
+        </li>
+        <li  title="DiamondQuery">
+            <a href="diamondquery.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                DiamondQuery
+            </a>
+        </li>
+        <li  title="FloatRange">
+            <a href="floatrange.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                FloatRange
+            </a>
+        </li>
+        <li  title="InputGirdle">
+            <a href="inputgirdle.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                InputGirdle
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="slds-grid slds-grid--vertical slds-navigation-list--vertical">
+    <h4 class="slds-text-title--caps slds-p-around--medium">Directives</h4>
+    <ul>
+        <li  title="deprecated">
+            <a href="deprecated.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                deprecated
+            </a>
+        </li>
+        <li  title="include">
+            <a href="include.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                include
+            </a>
+        </li>
+        <li  title="skip">
+            <a href="skip.doc.html" class="slds-navigation-list--vertical__action slds-text-link--reset slds-truncate">
+                skip
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+    </nav>
+    <main><section class="title slds-theme--inverse">
+    <div class="container slds-grid">
+        <div>
+        <button class="slds-button js-toggle-navigation less-than-medium">
+            <i class="material-icons slds-button__icon slds-button__icon--left">menu</i>
+            <span class="slds-text-title--caps">Types<span>
+        </button>
+        </div>
+        </div>
+    </div>
+    <div class="container">
+        <p class="slds-text-title--caps slds-text-color--weak">OBJECT</p>
+        <h1 class="slds-text-heading--large">DiamondList</h1>
+        <div class="slds-text-body--regular"></div>
+    </div>
+</section>
+<section>
+    <div class="container">
+        <h2 id="graphql-schema-definition" class="graphdoc-section__title slds-text-heading--medium slds-m-top--small">
+            <a href="#graphql-schema-definition">
+                <i class="material-icons">link</i>
+            </a>
+            GraphQL Schema definition
+        </h2>
+        <code class="highlight"><ul class="code" style="padding-left:28px"><li><span class="keyword operator ts">type</span> <span class="identifier">DiamondList</span> {</li><li></li><li><span class="tab"><span class="meta">items</span>: [<a class="support type" href="diamonditem.doc.html">DiamondItem</a>] </span></li><li></li><li><span class="tab"><span class="meta">total_count</span>: <a class="support type" href="int.doc.html">Int</a>! </span></li><li>}</li></ul></code>
+    </div>
+</section>
+<section>
+    <div class="container">
+        <h2 id="require-by" class="graphdoc-section__title slds-text-heading--medium slds-m-top--small">
+            <a href="#require-by">
+                <i class="material-icons">link</i>
+            </a>
+            Require by
+        </h2>
+        <ul class="require-by"><li><a href="query.doc.html" title="Query - ">Query<em></em></a><li></ul>
+    </div>
+</section>
+<footer>
+<div class="container slds-p-around--large">
+    <p class="slds-text-align--right slds-text-title--caps">
+        Generated with <a href="https://github.com/2fd/graphdoc#readme" target="_blank">graphdoc 2.4.0</a>
+    </p>
+</div>
+</footer>
+</main>
+    <script src="./scripts/focus-active.js"></script>
+    <script src="./scripts/filter-types.js"></script>
+    <script src="./scripts/toggle-navigation.js"></script>
+</body>
